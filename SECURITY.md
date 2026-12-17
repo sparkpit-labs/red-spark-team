@@ -1,10 +1,10 @@
 # Security Policy
 
-> 🔒 **Responsible disclosure protects users. Always follow this process.**
+> **Responsible disclosure protects users. Always follow this process.**
 
 ---
 
-## 🐕‍🦺 Supported Versions
+## Supported Versions
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -14,14 +14,14 @@ All security work and standards in this repository apply to the current `main` b
 
 ---
 
-## 🚨 Reporting a Vulnerability
+## Reporting a Vulnerability
 
-### In a Sparkpit Labs Project (any repo)
+### In a SparkPit Labs Project (any repo)
 
 **If you find a security vulnerability in any sparkpit-labs repository:**
 
 1. **Do NOT open a public GitHub issue** — public disclosure risks exploitation of users before a fix is ready
-2. **Contact the maintainers directly** — via GitHub Security Advisories (preferred) or org-level contact
+2. **Contact the maintainers privately.** Use private vulnerability reporting in the affected repository when available, or use an approved contact listed by that project. Do not post details publicly.
 3. **Include the following in your report:**
    - Project/repo name
    - Description of the vulnerability
@@ -50,7 +50,7 @@ Use GitHub's private vulnerability reporting:
 
 ---
 
-## 📖 Scope of This Repo
+## Scope of This Repo
 
 `red-spark-team` is a **security standards and coordination repo**. This policy applies to:
 
@@ -62,7 +62,7 @@ For vulnerabilities in **specific product repos**, report directly in those repo
 
 ---
 
-## 🔐 Security Standards We Maintain
+## Security Standards We Maintain
 
 - All audit findings are reviewed before being marked public
 - Proof-of-concept exploit code is kept private and excluded from committed files
@@ -73,7 +73,7 @@ For vulnerabilities in **specific product repos**, report directly in those repo
 
 ## Acknowledgements
 
-We maintain a public SECURITY acknowledgements page. Contributors who report responsibly disclosed vulnerabilities will be credited (unless anonymity is requested).
+We credit vulnerability reporters only with their permission.
 
 ---
 

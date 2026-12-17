@@ -1,8 +1,8 @@
 # red-spark-team
 
-> Security-first code review and vulnerability assessment for Sparkpit Labs projects.
+> Security-first code review and vulnerability assessment for SparkPit Labs projects.
 
-**red-spark-team** is the dedicated security and code review working group for [Sparkpit Labs](https://github.com/sparkpit-labs). We systematically identify, analyze, and document security weaknesses across the organization's repositories — before attackers do.
+**red-spark-team** is the dedicated security and code review working group for [SparkPit Labs](https://github.com/sparkpit-labs). We systematically identify, analyze, and document security weaknesses across the organization's repositories — before attackers do.
 
 ---
 
@@ -59,7 +59,7 @@ red-spark-team/
 If you've found a security vulnerability in any sparkpit-labs project:
 
 1. **Do NOT** open a public GitHub issue
-2. Email: *(TBD — contact via sparkpit-labs org)*
+2. Use the private reporting options in [SECURITY.md](./SECURITY.md).
 3. Include: affected project, description, steps to reproduce, impact assessment
 4. Expected response: acknowledgement within 48h, resolution timeline TBD based on severity
 
@@ -69,7 +69,7 @@ See [SECURITY.md](./SECURITY.md) for full policy.
 
 ## Contributing
 
-We welcome contributions — from typos in docs to full audit reports. Please read [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting PRs or issues. All contributors must follow our code of conduct and signing requirements.
+We welcome contributions — from typos in docs to full audit reports. Please read [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting PRs or issues. See the contributor guide for signing requirements.
 
 ---
 
