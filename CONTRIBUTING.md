@@ -4,7 +4,7 @@ Thank you for your interest in contributing to the red-spark-team security initi
 
 ---
 
-## 🚨 Security-First Guidelines
+## Security-First Guidelines
 
 ### Before You Start
 
@@ -14,19 +14,19 @@ Thank you for your interest in contributing to the red-spark-team security initi
 
 ---
 
-## 💡 Contribution Types
+## Contribution Types
 
-### 🐛 Bug Reports / Findings
+### Bug Reports / Findings
 - Use GitHub Issues (for non-sensitive findings only)
 - Include: affected component, description, reproduction steps, severity estimate
 - Do NOT include live exploit code or sensitive attack paths in public issues
 
-### 📝 Documentation Improvements
+### Documentation Improvements
 - Fixes, clarifications, and expansions are always welcome
 - Keep language professional and factual
 - Reference existing standards (OWASP, NIST, etc.) where appropriate
 
-### 🔧 Tooling & Automation
+### Tooling & Automation
 - Security scanners, linters, and CI/CD security checks
 - Must not introduce new dependencies without approval
 - Include usage docs and limitations in the PR description
@@ -38,17 +38,17 @@ Thank you for your interest in contributing to the red-spark-team security initi
 
 ---
 
-## 🔄 Pull Request Process
+## Pull Request Process
 
 ### 1. Fork & Branch
 
 ```bash
 # Create a feature branch from main
-git checkout -bfeat/description
+git checkout -b feat/description
 # or
-git checkout -bdocs/description
+git checkout -b docs/description
 # or
-git checkout -btool/description
+git checkout -b tool/description
 ```
 
 Branch naming: `feat/`, `docs/`, `tool/`, `fix/`, `audit/` + short description
@@ -88,7 +88,7 @@ Open a Pull Request against `main`. Fill out the PR template if one exists.
 
 ---
 
-## 📋 PR Checklist (Contributor)
+## PR Checklist (Contributor)
 
 Before submitting, confirm:
 
@@ -101,9 +101,9 @@ Before submitting, confirm:
 
 ---
 
-## ❓ Questions?
+## Questions?
 
-Open a Discussion or reach out through the sparkpit-labs org. For sensitive security matters, see [SECURITY.md](./SECURITY.md).
+Use this repository for non-sensitive project questions. For sensitive security matters, see [SECURITY.md](./SECURITY.md).
 
 ---
 
