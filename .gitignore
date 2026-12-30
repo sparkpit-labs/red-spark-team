@@ -1,0 +1,3 @@
+# Python bytecode cache (prevents local stdlib test runs from dirtying git status)
+__pycache__/
+*.py[cod]
